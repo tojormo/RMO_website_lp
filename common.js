@@ -93,6 +93,7 @@ const FOOTER_HTML = `
           <a href="${SITE_BASE}article/article_yamadanishiki.html">山田錦の高温障害対策</a>
           <a href="${SITE_BASE}article/article_tetsu.html">遊離酸化鉄と秋落ち</a>
           <a href="${SITE_BASE}article/article_kensa.html">山田錦の等級と検査規格</a>
+          <a href="${SITE_BASE}article/article_nenshu.html">米農家の年収と経営計画</a>
         </div>
         <div class="foot-col">
           <h5>Links</h5>
