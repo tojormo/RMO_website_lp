@@ -241,7 +241,7 @@ Googleフォーム「お問合せ（とうじょうRMO公式）」に書き込�
 | article_yamadanishiki | ymd_grain | ymd_sakagura_16x9（sakagura）、ymd_sake（締めの引用パネル） | ymd-ogp.jpg |
 | article_kensa | kensa-eyecatch（kensa-sakamai2.jpeg） | kensa-board、../images/yamadanishiki-app | kensa-ogp.jpg |
 | article_tetsu | tetsu-eyecatch（../images/tojo-hari） | tetsu-field（hero6） | tetsu-ogp.jpg |
-| article_nenshu | nenshu-eyecatch（noteの見出し画像） | nenshu-harvest、nenshu-gyakusan、nenshu-priority、nenshu-app | nenshu-ogp.jpg |
+| article_nenshu | nenshu-eyecatch（Drive の IMG_2070） | nenshu-gyakusan、nenshu-priority、nenshu-app | nenshu-ogp.jpg |
 
 （　）内は切り出し元の写真です。切り出し元は jpg のみ `article/images/` に保管しています（ページでは使っていません）。
 コラム一覧（`article/index.html`）の上部画像は `photo-02.webp` です。
